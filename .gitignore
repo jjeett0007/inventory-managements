@@ -7,3 +7,4 @@ server/.env/
 client/.next/
 config.bat
 node_modules
+.env
